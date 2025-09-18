@@ -1,0 +1,6 @@
+
+CRUD
+    * Create    --> (Create, insert)            ==> Concur.Updatable
+    * Read      --> (Select)                        ==> Concur.ReadOnly
+    * Update    --> (Set, update, alter)        ==> Concur.Updatable
+    * Delete    --> (Delete, truncate, drop)    ==> Concur.Updatable
